@@ -61,10 +61,10 @@ To get started with the **Amber and Oak Product Catalog**, clone this repository
 
 To clone the repository, run the following command in your terminal:
 
-```bash
-git clone https://github.com/yourusername/amber-and-oak.git
-Product Details
-Below is a selection of key products and their descriptions from our Amber and Oak collection.
+
+`git clone https://github.com/yourusername/amber-and-oak.git`
+`Product Details`
+`Below is a selection of key products and their descriptions from our Amber and Oak collection.`
 
 Scents
 1. Christmas Tree Soy Candle
