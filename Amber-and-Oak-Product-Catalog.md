@@ -127,3 +127,51 @@ Social Media:
 [Instagram](https://instagram.com/amberandoak)
 [Facebook](https://facebook.com/amberandoak)
 You can also check out our partner and sustainability initiatives at [Friends of the Earth](https://friendsoftheearth.uk/).
+
+
+SEO-Friendly Links for Your Website
+Vegan Candles
+Explore our collection of eco-friendly, cruelty-free, and vegan candles. Perfect for a sustainable and luxurious experience.
+
+Handmade Candles
+Discover our handcrafted, all-natural soy wax candles made with love and care for a long-lasting, clean burn.
+
+Candle Gifts
+Shop our range of beautifully packaged candles, perfect for gifting your loved ones a cozy and eco-conscious present this season.
+
+Christmas Candles
+Light up your holidays with our festive candles, including seasonal scents like Cinnamon Spice and Christmas Tree.
+
+Soy Candles
+Eco-friendly soy candles made with 100% natural ingredients for a cleaner, longer-lasting burn. Choose from various scents like Lavender, Vanilla, and more.
+
+Cinnamon Soy Candle
+Enjoy the rich, comforting fragrance of our Cinnamon Soy Candle – perfect for bringing warmth and coziness to your home.
+
+Lavender Soy Candle
+Relax and unwind with the calming scent of our Lavender Soy Candle, made with all-natural ingredients and a perfect addition to any peaceful setting.
+
+Cranberry & Spiced Ginger Candle
+Fill your home with the festive aromas of cranberry and spiced ginger for a refreshing, spicy ambiance this winter.
+
+Christmas Tree Soy Candle
+Embrace the festive season with the delightful fragrance of a Christmas Tree Soy Candle, a blend of cinnamon, clove, and orange.
+
+Candle Care Guide
+Learn how to make the most of your Amber and Oak candles with our expert candle care guide.
+
+Eco-Friendly Candles
+Our eco-conscious candles are crafted with natural soy wax and other sustainable ingredients, ensuring a clean, green burn for your home.
+
+Scented Soy Candles
+Discover our collection of beautifully scented soy candles, from floral and herbal to warm, cozy spices.
+
+How to Use These Links
+Link Text: You can use the anchor text (e.g., "Vegan Candles") as links throughout your website’s content, blog posts, or product descriptions.
+
+Internal Linking: Include these links in your navigation menus, sidebars, or footer for easy access to different categories, boosting the chances of your customers finding relevant products.
+
+Call to Action: Consider including some of these links in your product or category descriptions with a call-to-action (CTA). For example:
+
+"Looking for the perfect Candle Gifts for a friend or loved one? Browse our collection today!"
+"If you love Soy Candles, don’t miss our beautiful range of natural wax creations!"
